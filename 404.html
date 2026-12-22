@@ -13,21 +13,21 @@
   <script src="/js/main.js" defer></script>
 </head>
 <body>
-  <main style="max-width: 40rem; margin: 0 auto; padding: 4rem 1.25rem; text-align: center;">
-    <p class="mono" style="font-size: 4rem; margin: 0; color: var(--accent-dim);">404</p>
-    <h1 style="font-size: 1.5rem; margin: 1rem 0;">This route is not online.</h1>
-    <p style="color: var(--text-muted);">
-      The page you wanted has left the build, been renamed without telling DNS, or never existed outside a Slack link.
-      Unlike production outages, you can fix this one in about three seconds.
+  <main class="hero" style="text-align: center; padding-top: 4rem;">
+    <p class="mono" style="font-size: 2rem; margin: 0; color: var(--accent-dim);">404</p>
+    <h1 style="font-size: 1.35rem; margin: 1rem 0 0.5rem;">Page not found</h1>
+    <p style="color: var(--text-muted); margin: 0 0 2rem; font-size: 1rem;">
+      That URL doesn’t exist here. Double-check the path or head back home.
     </p>
-    <p style="margin-top: 2rem;">
-      <a href="/">Return home</a>
-      ·
-      <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="true" style="margin-left: 0.5rem;">Light mode</button>
-    </p>
-    <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 2.5rem;">
-      Still lost? <a href="/secret">/secret</a> might know something. Or not.
+    <p>
+      <a href="/">Home</a>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="true" style="margin-left: 0.75rem; vertical-align: middle;">Light mode</button>
     </p>
   </main>
+  <footer class="site-footer" style="justify-content: center;">
+    <p class="footer-meta">
+      <a href="/secret">/secret</a>
+    </p>
+  </footer>
 </body>
 </html>
