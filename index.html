@@ -28,7 +28,13 @@
     <header class="site-header">
       <div class="header-inner">
         <a class="brand" href="/">
-          <span class="brand-line">Rahul Reddy <span class="brand-sep">·</span> <span class="mono brand-handle">notonline</span></span>
+          <span class="brand-line">
+            Rahul Reddy <span class="brand-sep">·</span>
+            <span class="brand-handle-row">
+              <span class="icon icon-brand" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.25"/><path d="M5.5 8h5M8 5.5v5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"/><path d="M12.2 3.8l1.3-1.3" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" class="icon-accent"/></svg></span>
+              <span class="mono brand-handle">notonline</span>
+            </span>
+          </span>
         </a>
         <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="true">Light mode</button>
       </div>
@@ -37,30 +43,41 @@
     <main id="main" class="layout">
       <div class="col col-primary">
         <p class="intro">
-          I’m Rahul, based in Bengaluru. I build and run backend systems, cloud and on-premises infrastructure, networking, security,
-          and observability - production work, not frontend or core AI research.
+          I'm Rahul, based in Bengaluru. The site is called notonline; I mostly keep things online anyway -
+          backend systems, cloud and on-prem infrastructure, networking, security, and observability.
+          Production engineering, not centreing divs or training foundation models.
         </p>
 
         <section class="block" aria-labelledby="experience-heading">
           <h2 id="experience-heading">Experience</h2>
           <ul class="exp-list">
             <li>
-              <span class="exp-when mono">Twospoon Technologies Pvt. Ltd. · Jun 2024-present</span>
+              <span class="exp-when mono label-with-icon">
+                <span class="icon" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 2h4l1 2h5v9H3V2z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/><ellipse cx="5.2" cy="4" rx="1.4" ry="0.55" fill="currentColor" opacity="0.5"/><ellipse cx="10.8" cy="4" rx="1.4" ry="0.55" fill="currentColor" opacity="0.5"/><path d="M5.5 8.5c.8 1.2 2.2 2 3.5 2s2.7-.8 3.5-2" stroke="currentColor" stroke-width="1" stroke-linecap="round"/></svg></span>
+                Twospoon Technologies Pvt. Ltd. · Jun 2024-present
+              </span>
               Clients, in-house tools, team management, backend services, cloud and on-prem infrastructure, security, and monitoring
               operations for large-scale enterprise infrastructure monitoring in the Indian financial and brokerage ecosystem.
+              Someone has to watch the watchers.
             </li>
             <li>
-              <span class="exp-when">Founder</span>
+              <span class="exp-when label-with-icon">
+                <span class="icon" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8 1.5L2.5 4v4.5c0 3.2 2.4 6.1 5.5 6.8 3.1-.7 5.5-3.6 5.5-6.8V4L8 1.5z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg></span>
+                Founder
+              </span>
               Abhaya, a cybersecurity startup (subsequently acquired). Former CTO at a startup in the Indian financial-services technology ecosystem.
+              Unnamed on purpose; the NDAs survived the acquisition.
             </li>
             <li>
               <span class="exp-when">2021-2024</span>
               Cybersecurity analyst and cloud engineer: support across 40+ venture-lab portfolio startups, 20+ OWASP security assessments,
               an SMB security scanning and reporting platform, and multi-AZ, multi-region AWS infrastructure.
+              A polite way of saying "please patch that before Friday."
             </li>
             <li>
               <span class="exp-when">2021</span>
               QuickMetrix internship (Dkron), BA internship, freelance web development.
+              Learned early that cron schedules and client briefs both lie about effort.
             </li>
           </ul>
         </section>
@@ -71,13 +88,21 @@
           <h2 id="work-heading">Selected work</h2>
           <ul class="work-list">
             <li>
-              <span class="work-title">TSHQ</span>
+              <span class="work-title label-with-icon">
+                <span class="icon" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="5" height="12" rx="0.8" stroke="currentColor" stroke-width="1.1"/><rect x="9" y="2" width="5" height="12" rx="0.8" stroke="currentColor" stroke-width="1.1"/><circle cx="4.5" cy="5" r="0.7" fill="currentColor"/><circle cx="4.5" cy="8" r="0.7" fill="currentColor"/><circle cx="11.5" cy="5" r="0.7" fill="currentColor"/><circle cx="11.5" cy="8" r="0.7" fill="currentColor"/><path d="M2 14h12" stroke="currentColor" stroke-width="1.1"/></svg></span>
+                TSHQ
+              </span>
               On-premises server cluster at the Twospoon office: Proxmox VE, Ceph distributed storage, dedicated high-speed storage networking,
               OPNsense firewall, network segmentation, WireGuard and Tailscale, Cloudflare Tunnel, and zero-trust access.
+              Office-grade metal; virtualization done properly.
             </li>
             <li>
-              <span class="work-title">AI infrastructure</span>
+              <span class="work-title label-with-icon">
+                <span class="icon" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="8" r="1.8" stroke="currentColor" stroke-width="1.1"/><circle cx="12" cy="4" r="1.8" stroke="currentColor" stroke-width="1.1"/><circle cx="12" cy="12" r="1.8" stroke="currentColor" stroke-width="1.1"/><path d="M5.6 7.2L10.2 4.8M5.6 8.8l4.6 2.4" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg></span>
+                AI infrastructure
+              </span>
               Multi-provider LLM API gateway and orchestration (AWS Bedrock, Anthropic, OpenAI, and open-weight models).
+              One door in; vendors argue behind it.
             </li>
           </ul>
         </section>
@@ -86,19 +111,31 @@
           <h2 id="stack-heading">Technical stack</h2>
           <dl class="stack-rows">
             <div>
-              <dt>Backend &amp; automation</dt>
+              <dt class="label-with-icon">
+                <span class="icon icon-subtle" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 4.5h10v7H3v-7z" stroke="currentColor" stroke-width="1.1"/><path d="M6 8h4M8 6v4" stroke="currentColor" stroke-width="1" stroke-linecap="round"/></svg></span>
+                Backend &amp; automation
+              </dt>
               <dd>Node.js, TypeScript, JavaScript, backend APIs, distributed systems, infrastructure scripting</dd>
             </div>
             <div>
-              <dt>Cloud &amp; virtualisation</dt>
+              <dt class="label-with-icon">
+                <span class="icon icon-subtle" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.5 6.5L8 3l5.5 3.5V11L8 14.5 2.5 11V6.5z" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/><path d="M8 8v6.5M2.5 6.5L8 8l5.5-1.5" stroke="currentColor" stroke-width="1"/></svg></span>
+                Cloud &amp; virtualisation
+              </dt>
               <dd>AWS, Azure, GCP, Kubernetes, Docker, Proxmox VE, Ceph, Linux (RHEL, Ubuntu, Fedora/CachyOS), Nginx</dd>
             </div>
             <div>
-              <dt>Networking &amp; security</dt>
+              <dt class="label-with-icon">
+                <span class="icon icon-subtle" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2 8h3l1.5-3 2 6 1.5-3H14" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                Networking &amp; security
+              </dt>
               <dd>OPNsense, VLANs, routing and switching, WireGuard, Tailscale, Cloudflare Tunnel, ZTNA, Suricata, AdGuard Home, Unbound DNS, OWASP assessments, infrastructure hardening</dd>
             </div>
             <div>
-              <dt>Observability</dt>
+              <dt class="label-with-icon">
+                <span class="icon icon-subtle" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2 12V6l6-3 6 3v6l-6 3-6-3z" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/><path d="M8 9V3M2 6l6 3 6-3" stroke="currentColor" stroke-width="1"/></svg></span>
+                Observability
+              </dt>
               <dd>Zabbix, Checkmk, Prometheus ecosystem, InfluxDB, alerting and incident management</dd>
             </div>
           </dl>
@@ -113,19 +150,26 @@
             <a href="https://t.me/itznotonline">Telegram</a>
             <a href="/keybase.txt">Keybase</a>
           </p>
-          <p class="contact-secure">
-            <a href="https://pgp.notonline.live">Reach me securely with PGP</a>
-            <span class="contact-secure-detail">(<a href="https://pgp.notonline.live/key">armoured key</a>)</span>
+          <p class="contact-secure label-with-icon">
+            <span class="icon icon-accent-inline" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="4" y="7" width="8" height="6" rx="1" stroke="currentColor" stroke-width="1.1"/><path d="M5.5 7V5.5a2.5 2.5 0 015 0V7" stroke="currentColor" stroke-width="1.1"/><circle cx="8" cy="10" r="0.9" fill="currentColor"/></svg></span>
+            <span>
+              <a href="https://pgp.notonline.live">Reach me securely with PGP</a>
+              <span class="contact-secure-detail">(<a href="https://pgp.notonline.live/key">armoured key</a>)</span>
+            </span>
           </p>
         </section>
       </div>
     </main>
 
     <footer class="site-footer">
-      <p class="footer-meta">
-        <a href="/ssh.keys">SSH public keys</a>
-        <span aria-hidden="true">·</span>
-        <a href="/secret">/secret</a>
+      <p class="footer-meta label-with-icon">
+        <span class="icon icon-footer" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 3.5h10v9H3v-9z" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/><path d="M4.5 6h7M4.5 8.5h5" stroke="currentColor" stroke-width="1" stroke-linecap="round"/><path d="M6 11.5h1.5v1H6v-1z" fill="currentColor"/></svg></span>
+        <span>
+          <a href="/ssh.keys">SSH public keys</a>
+          <span aria-hidden="true">·</span>
+          <a href="/secret">/secret</a>
+          <span class="footer-aside">(yes, that one)</span>
+        </span>
       </p>
     </footer>
   </div>
