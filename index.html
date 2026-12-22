@@ -24,155 +24,110 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="/">
-        <span class="brand-name">Rahul Reddy</span>
-        <span class="brand-handle mono">notonline · online since 2019</span>
-      </a>
-      <nav class="nav" aria-label="Primary">
-        <a href="#experience">Experience</a>
-        <a href="#work">Work</a>
-        <a href="#stack">Stack</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="true">Light mode</button>
-    </div>
-  </header>
-
-  <main id="main">
-    <header class="hero">
-      <h1>Rahul Reddy</h1>
-      <p class="lede">
-        I’m Rahul, based in Bengaluru. I work on backend engineering, cloud and on-premises infrastructure,
-        networking, security, and observability - mostly building and operating production systems, and less on frontend or core AI research.
-      </p>
-      <p class="meta mono">@itznotonline · notonline.live</p>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="/">
+          <span class="brand-line">Rahul Reddy <span class="brand-sep">·</span> <span class="mono brand-handle">notonline</span></span>
+        </a>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="true">Light mode</button>
+      </div>
     </header>
 
-    <section id="experience" aria-labelledby="experience-heading">
-      <h2 id="experience-heading">Experience</h2>
-
-      <div class="entry">
-        <p class="entry-label"><span class="mono">Twospoon Technologies Pvt. Ltd.</span> · June 2024 – present</p>
-        <p>
-          I work with clients, build in-house tools, manage a team, and run backend services alongside cloud and on-premises infrastructure,
-          security, and monitoring operations - supporting large-scale enterprise infrastructure monitoring for the Indian financial and
-          brokerage ecosystem.
+    <main id="main" class="layout">
+      <div class="col col-primary">
+        <p class="intro">
+          I’m Rahul, based in Bengaluru. I build and run backend systems, cloud and on-premises infrastructure, networking, security,
+          and observability - production work, not frontend or core AI research.
         </p>
+
+        <section class="block" aria-labelledby="experience-heading">
+          <h2 id="experience-heading">Experience</h2>
+          <ul class="exp-list">
+            <li>
+              <span class="exp-when mono">Twospoon Technologies Pvt. Ltd. · Jun 2024-present</span>
+              Clients, in-house tools, team management, backend services, cloud and on-prem infrastructure, security, and monitoring
+              operations for large-scale enterprise infrastructure monitoring in the Indian financial and brokerage ecosystem.
+            </li>
+            <li>
+              <span class="exp-when">Founder</span>
+              Abhaya, a cybersecurity startup (subsequently acquired). Former CTO at a startup in the Indian financial-services technology ecosystem.
+            </li>
+            <li>
+              <span class="exp-when">2021-2024</span>
+              Cybersecurity analyst and cloud engineer: support across 40+ venture-lab portfolio startups, 20+ OWASP security assessments,
+              an SMB security scanning and reporting platform, and multi-AZ, multi-region AWS infrastructure.
+            </li>
+            <li>
+              <span class="exp-when">2021</span>
+              QuickMetrix internship (Dkron), BA internship, freelance web development.
+            </li>
+          </ul>
+        </section>
       </div>
 
-      <hr class="section-rule">
+      <div class="col col-secondary">
+        <section class="block" aria-labelledby="work-heading">
+          <h2 id="work-heading">Selected work</h2>
+          <ul class="work-list">
+            <li>
+              <span class="work-title">TSHQ</span>
+              On-premises server cluster at the Twospoon office: Proxmox VE, Ceph distributed storage, dedicated high-speed storage networking,
+              OPNsense firewall, network segmentation, WireGuard and Tailscale, Cloudflare Tunnel, and zero-trust access.
+            </li>
+            <li>
+              <span class="work-title">AI infrastructure</span>
+              Multi-provider LLM API gateway and orchestration (AWS Bedrock, Anthropic, OpenAI, and open-weight models).
+            </li>
+          </ul>
+        </section>
 
-      <div class="entry">
-        <p class="entry-label">Entrepreneurship &amp; leadership</p>
-        <ul class="plain">
-          <li>Founder of Abhaya, a cybersecurity startup (subsequently acquired).</li>
-          <li>Former CTO at a startup in the Indian financial-services technology ecosystem.</li>
-        </ul>
+        <section class="block block-stack" aria-labelledby="stack-heading">
+          <h2 id="stack-heading">Technical stack</h2>
+          <dl class="stack-rows">
+            <div>
+              <dt>Backend &amp; automation</dt>
+              <dd>Node.js, TypeScript, JavaScript, backend APIs, distributed systems, infrastructure scripting</dd>
+            </div>
+            <div>
+              <dt>Cloud &amp; virtualisation</dt>
+              <dd>AWS, Azure, GCP, Kubernetes, Docker, Proxmox VE, Ceph, Linux (RHEL, Ubuntu, Fedora/CachyOS), Nginx</dd>
+            </div>
+            <div>
+              <dt>Networking &amp; security</dt>
+              <dd>OPNsense, VLANs, routing and switching, WireGuard, Tailscale, Cloudflare Tunnel, ZTNA, Suricata, AdGuard Home, Unbound DNS, OWASP assessments, infrastructure hardening</dd>
+            </div>
+            <div>
+              <dt>Observability</dt>
+              <dd>Zabbix, Checkmk, Prometheus ecosystem, InfluxDB, alerting and incident management</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="block block-contact" aria-labelledby="contact-heading">
+          <h2 id="contact-heading">Contact</h2>
+          <p class="contact-links">
+            <a href="https://github.com/skynet-05">GitHub</a>
+            <a href="https://www.linkedin.com/in/reddyrahulv">LinkedIn</a>
+            <a href="https://x.com/itznotonline">X</a>
+            <a href="https://t.me/itznotonline">Telegram</a>
+            <a href="/keybase.txt">Keybase</a>
+          </p>
+          <p class="contact-secure">
+            <a href="https://pgp.notonline.live">Reach me securely with PGP</a>
+            <span class="contact-secure-detail">(<a href="https://pgp.notonline.live/key">armoured key</a>)</span>
+          </p>
+        </section>
       </div>
+    </main>
 
-      <hr class="section-rule">
-
-      <div class="entry">
-        <p class="entry-label">2021 – 2024 · Cybersecurity analyst &amp; cloud engineer</p>
-        <p>
-          Cloud and security support across 40+ venture-lab portfolio startups, 20+ OWASP security assessments, an SMB security
-          scanning and reporting platform, and multi-AZ, multi-region AWS infrastructure.
-        </p>
-      </div>
-
-      <hr class="section-rule">
-
-      <div class="entry">
-        <p class="entry-label">2021 · Early engineering</p>
-        <p>QuickMetrix internship (Dkron), BA internship, and freelance web development.</p>
-      </div>
-    </section>
-
-    <section id="work" aria-labelledby="work-heading">
-      <h2 id="work-heading">Selected engineering work</h2>
-
-      <div class="work-item">
-        <h3>TSHQ - Twospoon on-premises cluster</h3>
-        <p>
-          On-premises server cluster at the Twospoon office: Proxmox VE cluster, Ceph distributed storage, dedicated high-speed storage
-          networking, OPNsense firewall, network segmentation, WireGuard and Tailscale, Cloudflare Tunnel, and zero-trust access.
-        </p>
-      </div>
-
-      <hr class="section-rule">
-
-      <div class="work-item">
-        <h3>Enterprise infrastructure monitoring</h3>
-        <p>
-          Distributed monitoring architecture, observability, alerting, and large-scale operational migrations across multiple data centres.
-        </p>
-      </div>
-
-      <hr class="section-rule">
-
-      <div class="work-item">
-        <h3>Security assessment platform</h3>
-        <p>SMB-focused OWASP vulnerability scanning, security automation, and reporting.</p>
-      </div>
-
-      <hr class="section-rule">
-
-      <div class="work-item">
-        <h3>Multi-region cloud &amp; AI infrastructure</h3>
-        <p>
-          Multi-AZ and multi-region AWS architectures; multi-provider LLM API gateway and orchestration
-          (AWS Bedrock, Anthropic, OpenAI, and open-weight models).
-        </p>
-      </div>
-    </section>
-
-    <section id="stack" aria-labelledby="stack-heading">
-      <h2 id="stack-heading">Technical stack</h2>
-      <div class="stack-grid">
-        <div class="stack-group">
-          <h3>Backend &amp; automation</h3>
-          <p>Node.js, TypeScript, JavaScript, backend APIs, distributed systems, infrastructure scripting</p>
-        </div>
-        <div class="stack-group">
-          <h3>Cloud &amp; virtualisation</h3>
-          <p>AWS, Azure, GCP, Kubernetes, Docker, Proxmox VE, Ceph, Linux (RHEL, Ubuntu, Fedora/CachyOS), Nginx</p>
-        </div>
-        <div class="stack-group">
-          <h3>Networking &amp; security</h3>
-          <p>OPNsense, VLANs, routing and switching, WireGuard, Tailscale, Cloudflare Tunnel, ZTNA, Suricata, AdGuard Home, Unbound DNS, OWASP assessments, infrastructure hardening</p>
-        </div>
-        <div class="stack-group">
-          <h3>Observability</h3>
-          <p>Zabbix, Checkmk, Prometheus ecosystem, InfluxDB, alerting and incident management</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" aria-labelledby="contact-heading">
-      <h2 id="contact-heading">Contact</h2>
-      <p class="contact-links">
-        <a href="https://github.com/skynet-05">GitHub</a>
-        <a href="https://www.linkedin.com/in/reddyrahulv">LinkedIn</a>
-        <a href="https://x.com/itznotonline">X</a>
-        <a href="https://t.me/itznotonline">Telegram</a>
-        <a href="/keybase.txt">Keybase</a>
+    <footer class="site-footer">
+      <p class="footer-meta">
+        <a href="/ssh.keys">SSH public keys</a>
+        <span aria-hidden="true">·</span>
+        <a href="/secret">/secret</a>
       </p>
-      <p class="contact-secure">
-        <a href="https://pgp.notonline.live">Reach me securely with PGP</a>
-        <span class="contact-secure-detail">(<a href="https://pgp.notonline.live/key">armoured key</a>)</span>
-      </p>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <p>© Rahul Reddy</p>
-    <p class="footer-meta">
-      <a href="/ssh.keys">SSH public keys</a>
-      <span aria-hidden="true">·</span>
-      <a href="/secret">/secret</a>
-    </p>
-  </footer>
+    </footer>
+  </div>
 </body>
 </html>
